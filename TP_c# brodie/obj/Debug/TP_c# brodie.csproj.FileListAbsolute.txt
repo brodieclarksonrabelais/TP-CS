@@ -1,0 +1,7 @@
+C:\Users\eleve\source\repos\TP_c# brodie\TP_c# brodie\bin\Debug\TP_c# brodie.exe.config
+C:\Users\eleve\source\repos\TP_c# brodie\TP_c# brodie\bin\Debug\TP_c# brodie.exe
+C:\Users\eleve\source\repos\TP_c# brodie\TP_c# brodie\bin\Debug\TP_c# brodie.pdb
+C:\Users\eleve\source\repos\TP_c# brodie\TP_c# brodie\obj\Debug\TP_c# brodie.csproj.AssemblyReference.cache
+C:\Users\eleve\source\repos\TP_c# brodie\TP_c# brodie\obj\Debug\TP_c# brodie.csproj.CoreCompileInputs.cache
+C:\Users\eleve\source\repos\TP_c# brodie\TP_c# brodie\obj\Debug\TP_c# brodie.exe
+C:\Users\eleve\source\repos\TP_c# brodie\TP_c# brodie\obj\Debug\TP_c# brodie.pdb

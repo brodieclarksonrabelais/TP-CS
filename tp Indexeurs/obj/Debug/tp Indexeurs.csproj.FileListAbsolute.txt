@@ -1,0 +1,7 @@
+C:\Users\eleve\source\repos\TP_c# brodie\tp Indexeurs\bin\Debug\tp Indexeurs.exe.config
+C:\Users\eleve\source\repos\TP_c# brodie\tp Indexeurs\bin\Debug\tp Indexeurs.exe
+C:\Users\eleve\source\repos\TP_c# brodie\tp Indexeurs\bin\Debug\tp Indexeurs.pdb
+C:\Users\eleve\source\repos\TP_c# brodie\tp Indexeurs\obj\Debug\tp Indexeurs.csproj.AssemblyReference.cache
+C:\Users\eleve\source\repos\TP_c# brodie\tp Indexeurs\obj\Debug\tp Indexeurs.csproj.CoreCompileInputs.cache
+C:\Users\eleve\source\repos\TP_c# brodie\tp Indexeurs\obj\Debug\tp Indexeurs.exe
+C:\Users\eleve\source\repos\TP_c# brodie\tp Indexeurs\obj\Debug\tp Indexeurs.pdb

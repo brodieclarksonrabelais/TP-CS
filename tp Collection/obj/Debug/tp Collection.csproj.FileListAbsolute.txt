@@ -1,0 +1,7 @@
+C:\Users\eleve\source\repos\TP_c# brodie\tp Collection\obj\Debug\tp Collection.csproj.AssemblyReference.cache
+C:\Users\eleve\source\repos\TP_c# brodie\tp Collection\obj\Debug\tp Collection.csproj.CoreCompileInputs.cache
+C:\Users\eleve\source\repos\TP_c# brodie\tp Collection\bin\Debug\tp Collection.exe.config
+C:\Users\eleve\source\repos\TP_c# brodie\tp Collection\bin\Debug\tp Collection.exe
+C:\Users\eleve\source\repos\TP_c# brodie\tp Collection\bin\Debug\tp Collection.pdb
+C:\Users\eleve\source\repos\TP_c# brodie\tp Collection\obj\Debug\tp Collection.exe
+C:\Users\eleve\source\repos\TP_c# brodie\tp Collection\obj\Debug\tp Collection.pdb
